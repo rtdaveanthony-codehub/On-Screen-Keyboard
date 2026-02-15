@@ -1,0 +1,3 @@
+C:\Users\rtdav\source\repos\CppOnSreen\CppOnSreen\x64\Debug\CppOnSreen.vcxproj.AssemblyReference.cache
+C:\Users\rtdav\source\repos\CppOnSreen\CppOnSreen\x64\Debug\CppOnSreen.MyForm.resources
+C:\Users\rtdav\source\repos\CppOnSreen\CppOnSreen\x64\Debug\CppOnSreen.vcxproj.GenerateResource.cache
